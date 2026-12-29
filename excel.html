@@ -24,6 +24,19 @@
     <div class="project-img excel-dashboard-preview"><img src="assets/flipcart_sales.png" alt="Flipkart sales dashboard preview"></div>
     <div class="project-body"><p class="project-category">EXCEL DASHBOARD</p><h2>Flipkart Sales Dashboard</h2><p>Explore my Flipkart sales analysis dashboard and related Excel project materials.</p><div class="tech"><span>Excel</span><span>Sales</span><span>Dashboard</span></div><div class="project-buttons"><a href="https://drive.google.com/drive/folders/1rN2SZbX6izQaEKKBxNYf9YtqO5_2L2xS?usp=sharing" class="project-btn" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></div></div>
   </article>
+  <script>
+  const excelAttSlides = [
+    "assets/attendance_page_1.jpg",
+    "assets/attendance_page_2.jpg",
+    "assets/attendance_page_3.jpg",
+    "assets/attendance_page_4.jpg"
+  ];
+  let excelAttIndex = 0;
+  function slideExcelAtt(step) {
+    excelAttIndex = (excelAttIndex + step + excelAttSlides.length) % excelAttSlides.length;
+    document.getElementById("excelAttImg").src = excelAttSlides[excelAttIndex];
+  }
+ </script>
   <p class="project-back reveal"><a href="projects.html">← Back to all projects</a></p>
 </section></main>
 <footer><p>© 2026 Gaurav Gardade — All Rights Reserved.</p><button id="backToTop" aria-label="Back to top">↑</button></footer><script src="script.js"></script>
